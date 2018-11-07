@@ -1,4 +1,4 @@
-Welcome to the simple-3d-engine-directx-opengl wiki!
+Welcome to the Simple 3D Engine wiki!
 
 Dependencies:
 * [The Open-Asset-Importer-Lib (Assimp)](http://www.assimp.org/)
